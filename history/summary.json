@@ -69,11 +69,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/lbxibo.ust.hk.ico",
     "slug": "hkust-library",
     "status": "up",
-    "uptime": "99.37%",
+    "uptime": "99.38%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.37%",
+    "uptimeYear": "99.38%",
     "time": 1296,
     "timeDay": 1681,
     "timeWeek": 1550,
@@ -90,12 +90,12 @@
     "url": "https://bm.hkust.edu.hk",
     "icon": "https://icons.duckduckgo.com/ip3/bm.hkust.edu.hk.ico",
     "slug": "hkust-business-school",
-    "status": "up",
-    "uptime": "98.44%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.45%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.06%",
-    "uptimeYear": "98.44%",
+    "uptimeYear": "98.45%",
     "time": 1435,
     "timeDay": 315,
     "timeWeek": 1440,
@@ -116,7 +116,8 @@
       "2026-11-11": 130,
       "2026-11-10": 86,
       "2026-11-20": 233,
-      "2026-11-19": 177
+      "2026-11-19": 177,
+      "2026-12-13": 0
     }
   }
 ]
